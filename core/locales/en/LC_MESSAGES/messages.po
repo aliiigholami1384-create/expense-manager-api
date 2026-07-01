@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: expense-manager 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-01 10:00+0000\n"
+"PO-Revision-Date: 2026-07-01 10:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Expense messages
+msgid "expense_not_found"
+msgstr "Expense not found"
+
+msgid "expense_deleted_successfully"
+msgstr "Expense deleted successfully"
+
+msgid "category_not_found"
+msgstr "Category not found"
+
+msgid "category_deleted_successfully"
+msgstr "Category deleted successfully"
+
+msgid "category_list_empty"
+msgstr "Category list is empty"
+
+# Auth messages
+msgid "username_not_found"
+msgstr "Username not found"
+
+msgid "invalid_password"
+msgstr "Invalid password"
+
+msgid "login_successful"
+msgstr "Logged in successfully"
+
+msgid "register_successful"
+msgstr "User registered successfully"
+
+msgid "username_already_exists"
+msgstr "Username already exists"
+
+msgid "access_token_missing"
+msgstr "Access token missing in cookies"
+
+msgid "access_token_invalid"
+msgstr "Invalid access token"
+
+msgid "refresh_token_missing"
+msgstr "Refresh token missing in cookies"
+
+msgid "refresh_token_invalid"
+msgstr "Invalid refresh token"
+
+msgid "permission_denied"
+msgstr "You don't have permission to do this"
+
+msgid "logout_successful"
+msgstr "Logged out successfully"
+
+msgid "category_invalid"
+msgstr "The selected category is invalid or does not belong to you"
+
+msgid "password_mismatch"
+msgstr "Passwords do not match"
+
+msgid "total_expenses"
+msgstr "Total expenses"
+
+msgid "authentication_failed"
+msgstr "Authentication failed"
+
+msgid "token_expired"
+msgstr "Token has expired"
+
+msgid "invalid_signature"
+msgstr "Invalid token signature"
+
+msgid "invalid_token_decode"
+msgstr "Invalid token format"
+
+msgid "auth_error"
+msgstr "Authorization error"

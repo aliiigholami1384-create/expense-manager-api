@@ -1,0 +1,13 @@
+pyjwt
+PyJWT
+fastapi
+fastapi[standard]
+sqlalchemy
+alembic
+dotenv
+jwt
+fastapi uvicorn sqlalchemy
+pydantic_settings
+bcrypt==4.0.1 passlib
+python-i18n babel
+polib
